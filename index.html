@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDITE: título e descrição que aparecem no Google -->
+<title>Seu Negócio | Serviço de qualidade no seu bairro</title>
+<meta name="description" content="Descreva em uma frase o que seu negócio faz e onde fica.">
+<style>
+  /* EDITE AS CORES AQUI: o site inteiro muda */
+  :root {
+    --ink: #17212b;
+    --muted: #52606d;
+    --paper: #f7f9fa;
+    --line: #d9e0e5;
+    --brand: #0f6e5a;      /* cor principal */
+    --brand-dark: #0a5242;
+    --whats: #1fa855;      /* botão do WhatsApp */
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; }
+  .logo { font-weight: 800; font-size: 1.15rem; text-decoration: none; }
+
+  .btn { display: inline-block; background: var(--whats); color: #fff; font-weight: 700; padding: 12px 22px; border-radius: 8px; text-decoration: none; }
+  .btn:hover { filter: brightness(.92); }
+
+  .hero { padding: 72px 0 56px; background: var(--brand); color: #fff; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.1; max-width: 18ch; }
+  .hero p { margin: 18px 0 28px; max-width: 46ch; font-size: 1.1rem; opacity: .92; }
+
+  section { padding: 56px 0; }
+  h2 { font-size: 1.6rem; margin-bottom: 20px; }
+
+  .servicos { list-style: none; padding: 0; max-width: 640px; }
+  .servicos li { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .servicos span { color: var(--muted); }
+  .servicos strong { white-space: nowrap; }
+
+  .sobre p { max-width: 62ch; color: var(--muted); }
+
+  .contato { background: #fff; border-top: 1px solid var(--line); }
+  .contato dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 24px; margin-bottom: 28px; }
+  .contato dt { font-weight: 700; }
+
+  footer { padding: 24px 0; font-size: .9rem; color: var(--muted); }
+
+  .flutuante { position: fixed; right: 16px; bottom: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+
+  @media (max-width: 520px) { .contato dl { grid-template-columns: 1fr; } .contato dt { margin-top: 8px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <!-- EDITE: nome do negócio -->
+    <a class="logo" href="#">Seu Negócio</a>
+    <!-- EDITE: troque 5511999999999 pelo WhatsApp (55 + DDD + número, sem espaços) -->
+    <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20pelo%20site.">WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <!-- EDITE: a promessa principal do negócio -->
+      <h1>Atendimento de confiança perto de você</h1>
+      <p>Explique em uma ou duas frases o que você faz e por que o cliente deve escolher você.</p>
+      <a class="btn" href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento.">Pedir orçamento pelo WhatsApp</a>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="wrap">
+      <h2>Serviços e preços</h2>
+      <!-- EDITE: copie e cole uma linha <li> para cada serviço -->
+      <ul class="servicos">
+        <li><div><strong>Serviço 1</strong><br><span>Descrição curta do que está incluso</span></div><strong>R$ 00</strong></li>
+        <li><div><strong>Serviço 2</strong><br><span>Descrição curta do que está incluso</span></div><strong>R$ 00</strong></li>
+        <li><div><strong>Serviço 3</strong><br><span>Descrição curta do que está incluso</span></div><strong>R$ 00</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div class="wrap">
+      <h2>Quem somos</h2>
+      <!-- EDITE: conte a história do negócio em poucas linhas -->
+      <p>Somos um negócio local, atendendo o bairro desde [ano]. Conte aqui quem está por trás, há quanto tempo atua e o que faz o seu trabalho ser diferente.</p>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="wrap">
+      <h2>Fale com a gente</h2>
+      <!-- EDITE: endereço, horário e telefone -->
+      <dl>
+        <dt>Endereço</dt><dd>Rua Exemplo, 123, Bairro, Cidade</dd>
+        <dt>Horário</dt><dd>Segunda a sexta, 9h às 18h<br>Sábado, 9h às 13h</dd>
+        <dt>Telefone</dt><dd>(11) 99999-9999</dd>
+      </dl>
+      <a class="btn" href="https://wa.me/5511999999999">Chamar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Seu Negócio. Todos os direitos reservados.</div>
+</footer>
+
+<a class="btn flutuante" href="https://wa.me/5511999999999" aria-label="Chamar no WhatsApp">WhatsApp</a>
+
+</body>
+</html>
